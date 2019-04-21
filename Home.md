@@ -1,0 +1,1 @@
+compile 'com.solin:KPermission:0.1.8'
